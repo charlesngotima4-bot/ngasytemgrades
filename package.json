@@ -1,0 +1,26 @@
+{
+  "name": "niga-windows-app",
+  "version": "1.0.0",
+  "description": "NIGA Grading System - Namuleri International Girls Academy",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "build": {
+    "appId": "com.niga.grading",
+    "productName": "NIGA Grading System",
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.2.2",
+    "electron-builder": "^26.18.0"
+  }
+}
